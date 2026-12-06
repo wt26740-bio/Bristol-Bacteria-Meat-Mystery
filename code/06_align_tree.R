@@ -1,0 +1,6 @@
+library(Biostrings)
+library(msa)
+prot <- readAAStringSet("results/all_renamed.fasta")
+aln <- msa(prot, method = "ClustalOmega")
+writeXStringSet(as(unmasked(aln), "AAStringSet"), "results/aligned_proteins.fasta")
+cat("alignment length:", ncol(aln), "\n")

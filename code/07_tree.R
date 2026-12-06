@@ -1,0 +1,10 @@
+library(ape)
+aln <- read.FASTA("results/aligned_proteins.fasta", type = "AA")
+d <- dist.aa(as.matrix(aln), pairwise.deletion = TRUE)
+tree <- nj(d)
+tree <- root(tree, outgroup = "OUTGROUP_Escherichia_coli", resolve.root = TRUE)
+xmax <- max(node.depth.edgelength(tree))
+png("results/tree.png", width = 1600, height = 1200, res = 150)
+plot(tree, cex = 0.8, no.margin = TRUE, x.lim = 1.6 * xmax)
+dev.off()
+

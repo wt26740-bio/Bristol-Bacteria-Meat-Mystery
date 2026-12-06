@@ -1,0 +1,21 @@
+seq033 ref1: WP_012751038.1 Micrococcus luteus 99.91% 1168aa
+seq033 ref2: WP_345360685.1 Citricoccus nitrophenolicus 1173aa
+seq033 ref3: WP_278856784.1 Kocuria palustris 1168aa
+seq033 ref4: WP_481737786.1 Arthrobacter paludis 1168aa
+seq053 ref1: WP_013582405.1 Bifidobacterium longum 99.92% 1187aa
+seq053 ref2: WP_415694640.1 Gardnerella vaginalis 90.30% 1188aa
+seq053 ref3: WP_317643282.1 Bombiscardovia apis 87.18% 1188aa
+seq053 ref4: WP_188354922.1 Galliscardovia ingluviei 84.99% 1207aa
+seq068 ref1: WP_000918667.1 Staphylococcus (multispecies) 99.92% 1183aa
+seq068 ref2: WP_325889311.1 Mammaliicoccus sciuri 89.10% 1184aa
+seq068 ref3: WP_138072715.1 Macrococcoides canis 88.71% 1180aa
+seq068 ref4: WP_224183614.1 Macrococcus armenti 88.62% 1180aa
+seq074 ref1: WP_114328543.1 Brachybacterium alimentarium 99.83% 1162aa
+seq074 ref2: WP_058235310.1 Devriesea agamarum 87.95% 1159aa
+seq074 ref3: WP_065247378.1 Dermabacter vaginalis 87.61% 1161aa
+seq074 ref4: WP_156198170.1 Actinotalea caeni 78.25% 1165aa
+seq092 ref1: WP_058011659.1 Lactiplantibacillus plantarum 99.83% 1204aa
+seq092 ref2: WP_152537314.1 Liquorilactobacillus sucicola 88.39% 1201aa
+seq092 ref3: WP_057751121.1 Pediococcus cellicola 88.02% 1205aa
+seq092 ref4: WP_264999138.1 Levilactobacillus namurensis 87.87% 1207aa
+outgroup: NP_418414.1 Escherichia coli K-12 MG1655 RpoB 1342aa
