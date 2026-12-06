@@ -19,3 +19,10 @@ seq092 ref2: WP_152537314.1 Liquorilactobacillus sucicola 88.39% 1201aa
 seq092 ref3: WP_057751121.1 Pediococcus cellicola 88.02% 1205aa
 seq092 ref4: WP_264999138.1 Levilactobacillus namurensis 87.87% 1207aa
 outgroup: NP_418414.1 Escherichia coli K-12 MG1655 RpoB 1342aa
+Protein: DNA-directed RNA polymerase subunit beta (RpoB)
+NCBI protein references:
+Group 1: https://www.ncbi.nlm.nih.gov/protein/WP_000918667.1
+Group 2: https://www.ncbi.nlm.nih.gov/protein/WP_013582405.1
+Group 3: https://www.ncbi.nlm.nih.gov/protein/WP_058011659.1
+Group 4: https://www.ncbi.nlm.nih.gov/protein/WP_012751038.1
+Group 5: https://www.ncbi.nlm.nih.gov/protein/WP_114328543.1
