@@ -64,3 +64,11 @@ Some steps were done by hand and are not in the scripts.
 5. The representative of each group is the sequence with the lowest mean distance to the others in its group.
 6. Proteins were found by translating all six reading frames with genetic code table 11 (bacterial) and taking the longest stop-free stretch.
 
+
+
+\## AI use 
+
+
+
+The AI use declaration and the summary of prompts are in AI\_USE.md.
+
