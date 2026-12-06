@@ -1,4 +1,4 @@
-\# Draft notes
+\# Bacteria in meat outbreak: sequence analysis pipeline
 
 * Aligned all 100 sequences with ClustalOmega (R package msa) because sequence lengths differ and MAFFT is not installed.
 * &#x20;Distances: JC69 with pairwise.deletion = TRUE.
@@ -8,4 +8,48 @@
 * Step 1 (code/01\_prepare\_data.sh): copied all 100 FASTA files into data/working\_sequences/ and added the outlet name to each header with sed (e.g. >outlet\_01|seq013), so the outlet is kept after pooling the sequences.
 * Step 2 (code/02\_identify\_groups.R, R 4.6.1): k-means (nstart = 25, set.seed(1)) on the first 10 PCoA axes, testing k from 2 to 10 and choosing k by mean silhouette width.
 * Step 4 (code/03\_find\_orfs.py, Python 3.13.17, Biopython 1.88): translated all six reading frames (both strands) with genetic code table 11 (bacterial). Chose the longest stop-free stretch. All five representatives gave strand + and frame 0, with protein lengths 1162-1204 aa. Output: results/representative\_proteins.fasta
+
+
+
+\## Overview
+
+This project analyses 100 bacterial DNA sequences collected from food outlets.
+
+The pipeline groups the sequences, identifies each group with BLASTP,and builds a phylogenetic tree.
+
+
+
+\## Requirements
+
+* R 4.6.1 with the packages msa, Biostrings, ape, cluster and ggplot2
+
+Python 3.13.17 with Biopython 1.88
+
+
+
+\## Data
+
+The raw course data is not uploaded. To run the code, put the outlet folders in data/sequences\_by\_outlet/.
+
+
+
+\## How to run
+
+Run everything from the project folder, in this order (steps 01 to 07).
+
+Step 01: bash code/01\_prepare\_data.sh (copies the FASTA files and adds the outlet name to each header)
+
+Step 02: Rscript code/02\_identify\_groups.R (aligns the sequences, makes the two PCoA plots and finds the 5 groups)
+
+Step 03: python code/03\_find\_orfs.py (finds the protein in each group's representative sequence)
+
+Step 04: python code/04\_fetch\_references.py results/references\_seq033.fasta WP\_012751038.1 WP\_345360685.1 WP\_278856784.1 WP\_481737786.1 (downloads the reference proteins from NCBI; repeat for each of the 5 groups with its own accessions from results/reference\_notes.txt)
+
+Step 05: python code/05\_rename.py (renames the sequences using results/names.txt)
+
+Step 06: Rscript code/06\_align\_tree.R (aligns the 26 proteins)
+
+Step 07: Rscript code/07\_tree.R (builds the rooted tree and saves results/tree.png)
+
+
 
