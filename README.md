@@ -1,16 +1,16 @@
-\# Bacteria in meat outbreak: sequence analysis pipeline
+# Bacteria in meat outbreak: sequence analysis pipeline
 
 
 
-\## Overview
+## Overview
 
 This project analyses 100 bacterial DNA sequences collected from food outlets.
 
-The pipeline groups the sequences, identifies each group with BLASTP,and builds a phylogenetic tree.
+The pipeline groups the sequences, identifies each group with BLASTP, and builds a phylogenetic tree.
 
 
 
-\## Requirements
+## Requirements
 
 * R 4.6.1 with the packages msa, Biostrings, ape, cluster and ggplot2
 
@@ -18,44 +18,44 @@ Python 3.13.17 with Biopython 1.88
 
 
 
-\## Data
+## Data
 
-The raw course data is not uploaded. To run the code, put the outlet folders in data/sequences\_by\_outlet/.
+The raw course data is not uploaded. To run the code, put the outlet folders in data/sequences_by_outlet/.
 
 
 
-\## How to run
+## How to run
 
 Run everything from the project folder, in this order (steps 01 to 07).
 
-Step 01: bash code/01\_prepare\_data.sh (copies the FASTA files and adds the outlet name to each header)
+Step 01: bash code/01_prepare_data.sh (copies the FASTA files and adds the outlet name to each header)
 
-Step 02: Rscript code/02\_identify\_groups.R (aligns the sequences, makes the two PCoA plots and finds the 5 groups)
+Step 02: Rscript code/02_identify_groups.R (aligns the sequences, makes the two PCoA plots and finds the 5 groups)
 
-Step 03: python code/03\_find\_orfs.py (finds the protein in each group's representative sequence)
+Step 03: python code/03_find_orfs.py (finds the protein in each group's representative sequence)
 
-Step 04: python code/04\_fetch\_references.py results/references\_seq033.fasta WP\_012751038.1 WP\_345360685.1 WP\_278856784.1 WP\_481737786.1 (downloads the reference proteins from NCBI; repeat for each of the 5 groups with its own accessions from results/reference\_notes.txt)
+Step 04: python code/04_fetch_references.py results/references_seq033.fasta WP_012751038.1 WP_345360685.1 WP_278856784.1 WP_481737786.1 (downloads the reference proteins from NCBI; repeat for each of the 5 groups with its own accessions from results/reference_notes.txt)
 
-Step 05: python code/05\_rename.py (renames the sequences using results/names.txt)
+Step 05: python code/05_rename.py (renames the sequences using results/names.txt)
 
-Step 06: Rscript code/06\_align\_tree.R (aligns the 26 proteins)
+Step 06: Rscript code/06_align_tree.R (aligns the 26 proteins)
 
-Step 07: Rscript code/07\_tree.R (builds the rooted tree and saves results/tree.png)
+Step 07: Rscript code/07_tree.R (builds the rooted tree and saves results/tree.png)
 
 
 
-\## Manual steps
+## Manual steps
 
 Some steps were done by hand and are not in the scripts.
 
-1. Renamed the course zip file with mv and unzipped it with unzip, then moved the outlet folders to data/sequences\_by\_outlet/.
-2. Ran BLASTP on the NCBI website for the representative protein of each group, and saved the best matches in results/reference\_notes.txt
-3. Chose four reference proteins for each group from the BLASTP results (the best hit plus three other genera found with an exclusion search), and E. coli RpoB (NP\_418414.1) as the outgroup.
-4. Joined the representative proteins, the reference proteins and the outgroup into results/all\_proteins.fasta, and wrote results/names.txt (old name, new name) with echo.
+1. Renamed the course zip file with mv and unzipped it with unzip, then moved the outlet folders to data/sequences_by_outlet/.
+2. Ran BLASTP on the NCBI website for the representative protein of each group, and saved the best matches in results/reference_notes.txt
+3. Chose four reference proteins for each group from the BLASTP results (the best hit plus three other genera found with an exclusion search), and E. coli RpoB (NP_418414.1) as the outgroup.
+4. Joined the representative proteins, the reference proteins and the outgroup into results/all_proteins.fasta, and wrote results/names.txt (old name, new name) with echo.
 
 
 
-\## Why these tools
+## Why these tools
 
 1. Clustal Omega (R package msa) aligns the sequences because their lengths differ and MAFFT is not installed.
 2. Distances between sequences were calculated with the JC69 model, which corrects for multiple changes at the same site and is simple, with pairwise.deletion = TRUE to ignore gaps.
@@ -66,9 +66,9 @@ Some steps were done by hand and are not in the scripts.
 
 
 
-\## AI use 
+## AI use
 
 
 
-The AI use declaration and the summary of prompts are in AI\_USE.md.
+The AI use declaration and the summary of prompts are in AI_USE.md.
 
