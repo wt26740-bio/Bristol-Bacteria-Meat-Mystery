@@ -1,4 +1,4 @@
-\# AI use declaration
+# AI use declaration
 
 
 
@@ -28,41 +28,41 @@ I could not word some sentences in the README well, so the AI helped me clarify 
 
 
 
-\## Prompts (summary)
+## Prompts (summary)
 
 
 
 
 
-1\. Explanations of the Bash steps for copying files and editing headers.
+1. Explanations of the Bash steps for copying files and editing headers.
 
 
 
 
 
-2\. Explanations of PCoA, k-means and silhouette analysis in R, and of the results.
+2. Explanations of PCoA, k-means and silhouette analysis in R, and of the results.
 
 
 
 
 
-3\. Explanations of ORF finding and translation in Python.
+3. Explanations of ORF finding and translation in Python.
 
 
 
 
 
-4\. Help with alignment, tree building and error messages in R.
+4. Help with alignment, tree building and error messages in R.
 
 
 
 
 
-5\. Suggestions for the structure of the report.
+5. Suggestions for the structure of the report.
 
 
 
 
 
-6\. Explanations of BLASTP, references and outgroups, and help with Git, GitHub and the README.
+6. Explanations of BLASTP, references and outgroups, and help with Git, GitHub and the README.
 
