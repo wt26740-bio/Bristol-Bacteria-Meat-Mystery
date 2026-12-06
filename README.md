@@ -53,7 +53,7 @@ Step 07: Rscript code/07\_tree.R (builds the rooted tree and saves results/tree.
 
 
 
-\## Manual steps 
+\## Manual steps
 
 Some steps were done by hand and are not in the scripts.
 
@@ -63,4 +63,11 @@ Some steps were done by hand and are not in the scripts.
 4. Joined the representative proteins, the reference proteins and the outgroup into results/all\_proteins.fasta, and wrote results/names.txt (old name, new name) with echo.
 
 
+
+\## Why these tools
+
+1. Clustal Omega (R package msa) aligns the sequences because their lengths differ and MAFFT is not installed.
+2. Distances between sequences were calculated with the JC69 model, which corrects for multiple changes at the same site and is simple, with pairwise.deletion = TRUE to ignore gaps.
+3. k-means on the first 10 PCoA axes found the groups, and the mean silhouette width was used to choose k (k = 5 gave the highest value, 0.81).
+4. The tree was built with neighbour-joining from protein distances (R package ape) and rooted with E. coli RpoB, because it is fast and simple for one protein.
 
