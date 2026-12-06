@@ -53,3 +53,14 @@ Step 07: Rscript code/07\_tree.R (builds the rooted tree and saves results/tree.
 
 
 
+\## Manual steps 
+
+Some steps were done by hand and are not in the scripts.
+
+1. Renamed the course zip file with mv and unzipped it with unzip, then moved the outlet folders to data/sequences\_by\_outlet/.
+2. Ran BLASTP on the NCBI website for the representative protein of each group, and saved the best matches in results/reference\_notes.txt
+3. Chose four reference proteins for each group from the BLASTP results (the best hit plus three other genera found with an exclusion search), and E. coli RpoB (NP\_418414.1) as the outgroup.
+4. Joined the representative proteins, the reference proteins and the outgroup into results/all\_proteins.fasta, and wrote results/names.txt (old name, new name) with echo.
+
+
+
