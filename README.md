@@ -28,6 +28,8 @@ The raw course data is not uploaded. To run the code, put the outlet folders in 
 
 Run everything from the project folder, in this order (steps 01 to 07).
 
+Manual steps are done between the scripts: Manual step 1 before Step 01, Manual steps 2 and 3 after Step 03 and before Step 04, and Manual step 4 after Step 04 and before Step 05.
+
 Step 01: bash code/01_prepare_data.sh (copies the FASTA files and adds the outlet name to each header)
 
 Step 02: Rscript code/02_identify_groups.R (aligns the sequences, makes the two PCoA plots and finds the 5 groups)
