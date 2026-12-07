@@ -26,7 +26,7 @@ The raw course data is not uploaded. To run the code, put the outlet folders in 
 
 ## How to run
 
-Run everything from the project folder, in this order (steps 01 to 07).
+Run everything from the project folder, in this order (steps 01 to 08).
 
 Manual steps are done between the scripts: Manual step 1 before Step 01, Manual steps 2 and 3 after Step 03 and before Step 04, and Manual step 4 after Step 04 and before Step 05.
 
@@ -43,6 +43,8 @@ Step 05: python code/05_rename.py (renames the sequences using results/names.txt
 Step 06: Rscript code/06_align_tree.R (aligns the 26 proteins)
 
 Step 07: Rscript code/07_tree.R (builds the rooted tree and saves results/tree.png)
+
+Step 08: Rscript code/08_fisher_test.R (tests whether Group 1 is linked to outlets 01 and 02)
 
 
 
