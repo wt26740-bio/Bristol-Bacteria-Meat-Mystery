@@ -62,7 +62,7 @@ Some steps were done by hand and are not in the scripts.
 3. k-means on the first 10 PCoA axes found the groups, and the mean silhouette width was used to choose k (k = 5 gave the highest value, 0.81).
 4. The tree was built with neighbour-joining from protein distances (R package ape) and rooted with E. coli RpoB, because it is fast and simple for one protein.
 5. The representative of each group is the sequence with the lowest mean distance to the others in its group.
-6. Proteins were found by translating all six reading frames with genetic code table 11 (bacterial) and taking the longest stop-free stretch.
+6. Proteins were found by translating all six reading frames with genetic code table 11 (bacterial) and taking the longest stop-free stretch that contains at least one methionine (M).
 
 
 
